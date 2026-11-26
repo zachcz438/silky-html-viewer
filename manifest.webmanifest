@@ -1,0 +1,43 @@
+{
+  "name": "丝滑 HTML 预览器",
+  "short_name": "HTML秒开",
+  "description": "专为微信 iOS / Android 打造的零延迟满血 HTML 预览器，支持交互脚本、宽屏等比缩放与离线书签库。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F6F8",
+  "theme_color": "#07C160",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "share_target": {
+    "action": "./?share-target=1",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url",
+      "files": [
+        {
+          "name": "file",
+          "accept": [
+            "text/html",
+            "application/xhtml+xml",
+            "text/plain",
+            ".html",
+            ".htm",
+            ".xhtml",
+            ".svg"
+          ]
+        }
+      ]
+    }
+  }
+}
